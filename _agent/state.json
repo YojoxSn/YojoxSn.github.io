@@ -44,13 +44,18 @@
       "slug": "",
       "url": "https://tryhackme.com/p/YojoxSn",
       "processed_at": "2026-12-21"
+    },
+    "stats-2026-12-28": {
+      "slug": "",
+      "url": "https://tryhackme.com/p/YojoxSn",
+      "processed_at": "2026-12-28"
     }
   },
   "pending": {},
   "last_post": {
-    "bluesky": "2026-12-21",
-    "mastodon": "2026-12-21"
+    "bluesky": "2026-12-28",
+    "mastodon": "2026-12-28"
   },
-  "last_stats_post": "2026-12-21",
-  "last_seo_check": "2026-12-21"
+  "last_stats_post": "2026-12-28",
+  "last_seo_check": "2026-12-28"
 }
